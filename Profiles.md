@@ -1,1 +1,1 @@
-Coming soon
+By clicking on the player, you can access the profiles manager, there you can create or delete profiles.
