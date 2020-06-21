@@ -1,1 +1,1 @@
-You can select your purcheased skins by going on `Shop` > `Selection`, Here you can select your best skin
+You can select your purcheased skins by going on `Shop` > `Selection`, Here you can select your best skin!
