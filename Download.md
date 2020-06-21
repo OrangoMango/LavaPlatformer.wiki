@@ -12,3 +12,4 @@ or  [download the zip](https://github.com/OrangoMango/LavaPlatformer/archive/mas
 
 
 # Windows without python
+Run [this](https://github.com/OrangoMango/LavaPlatformer/raw/master/LavaPlatformer-OrangoMango.exe) .exe file
