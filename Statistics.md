@@ -1,1 +1,1 @@
-Coming soon
+By clicking on the statistics button you can view all your data in your account
